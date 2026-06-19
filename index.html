@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto Integrador - Senac MS</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+header{
+    background:#1565C0;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FF9800;
+}
+
+.hero{
+    min-height:70vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(
+        rgba(21,101,192,0.9),
+        rgba(21,101,192,0.9)
+    );
+    color:white;
+}
+
+.hero-content h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#FF9800;
+    color:white;
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e68900;
+    transform:translateY(-2px);
+}
+
+.section{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    color:#1565C0;
+    font-size:2rem;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#1565C0;
+    margin-bottom:15px;
+}
+
+.preco-antigo{
+    text-decoration:line-through;
+    color:#888;
+}
+
+.preco-novo{
+    color:#FF9800;
+    font-size:1.5rem;
+    font-weight:bold;
+    margin:8px 0;
+}
+
+.tag{
+    display:inline-block;
+    padding:6px 12px;
+    border-radius:20px;
+    color:white;
+    font-size:.9rem;
+    margin-top:10px;
+}
+
+.vermelho{
+    background:#e53935;
+}
+
+.amarelo{
+    background:#fbc02d;
+    color:#333;
+}
+
+.verde{
+    background:#43a047;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.stat{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    min-width:220px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.stat h2{
+    color:#1565C0;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+}
+
+footer{
+    background:#1565C0;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2rem;
+}
+
+nav{
+    display:none;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">Projeto Integrador - Senac MS</div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Promoções</a>
+        <a href="#sobre">Sobre</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <h1>Menos desperdício, mais economia.</h1>
+
+        <p>
+            Encontre produtos próximos da validade com descontos especiais.
+            Economize enquanto ajuda a reduzir o desperdício de alimentos.
+        </p>
+
+        <a href="#produtos" class="btn">
+            Ver Promoções
+        </a>
+    </div>
+</section>
+
+<section class="section" id="produtos">
+
+    <h2 class="section-title">
+        Produtos em Promoção
+    </h2>
+
+ <div class="cards">
+
+    <div class="card">
+        <h3>🍪 Bolacha Negresco</h3>
+
+        <p class="preco-antigo">
+            De: R$ 4,99
+        </p>
+
+        <p class="preco-novo">
+            R$ 2,99
+        </p>
+
+        <p>Vencimento: 21/06/2026</p>
+
+        <span class="tag vermelho">
+            40% OFF • Vence em 2 dias
+        </span>
+    </div>
+
+    <div class="card">
+        <h3>🥨 Salgadinho Kro Presunto</h3>
+
+        <p class="preco-antigo">
+            De: R$ 7,99
+        </p>
+
+        <p class="preco-novo">
+            R$ 4,99
+        </p>
+
+        <p>Vencimento: 22/06/2026</p>
+
+        <span class="tag vermelho">
+            38% OFF • Vence em 3 dias
+        </span>
+    </div>
+
+    <div class="card">
+        <h3>⚡ Energético Monster 473ml</h3>
+
+        <p class="preco-antigo">
+            De: R$ 12,99
+        </p>
+
+        <p class="preco-novo">
+            R$ 8,99
+        </p>
+
+        <p>Vencimento: 24/06/2026</p>
+
+        <span class="tag amarelo">
+            31% OFF • Vence em 5 dias
+        </span>
+    </div>
+
+    <div class="card">
+        <h3>🥤 Refrigerante Coca-Cola 2L</h3>
+
+        <p class="preco-antigo">
+            De: R$ 11,99
+        </p>
+
+        <p class="preco-novo">
+            R$ 7,99
+        </p>
+
+        <p>Vencimento: 23/06/2026</p>
+
+        <span class="tag amarelo">
+            33% OFF • Vence em 4 dias
+        </span>
+    </div>
+
+</div>
+
+</section>
+
+<section class="section" id="sobre">
+
+    <h2 class="section-title">
+        Sobre o Projeto
+    </h2>
+
+    <div class="about">
+
+        <p>
+            Este projeto foi desenvolvido como parte do Projeto Integrador
+            do Senac MS com o objetivo de reduzir o desperdício de alimentos
+            e promover o consumo consciente.
+        </p>
+
+        <br>
+
+        <p>
+            A plataforma permite que clientes encontrem produtos próximos
+            da validade com preços reduzidos, gerando benefícios para os
+            consumidores, para os estabelecimentos e para o meio ambiente.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>
+        Projeto Integrador • Senac MS • 2026
+    </p>
+</footer>
+
+</body>
+</html>
